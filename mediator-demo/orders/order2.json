@@ -1,0 +1,7 @@
+{
+  "orderId": "ORD-002",
+  "items": [
+    { "sku": "AGUA_TRATADA", "qty": 3, "price": 8 },
+    { "sku": "SUPERVISION", "qty": 1, "price": 20 }
+  ]
+}

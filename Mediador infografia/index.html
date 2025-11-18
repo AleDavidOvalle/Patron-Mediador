@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patrón de Diseño: Mediator</title>
+    <!-- Los estilos CSS se mantienen igual -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
+      body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+      @media print {
+          .no-print { display: none; }
+          main { max-width: 100% !important; padding: 0 !important; }
+          body { background-color: #fff; }
+          div { box-shadow: none !important; border: 1px solid #e2e8f0; }
+      }
+      .animated-line {
+          stroke-dasharray: 1000;
+          stroke-dashoffset: 1000;
+          animation: draw-line-loop 5s ease-in-out infinite;
+      }
+      @keyframes draw-line-loop {
+          0% { stroke-dashoffset: 1000; }
+          40% { stroke-dashoffset: 0; }
+          60% { stroke-dashoffset: 0; }
+          100% { stroke-dashoffset: 1000; }
+      }
+      .code-comment { color: #6a9955; }
+      .code-keyword { color: #c792ea; font-weight: bold; }
+      .code-class { color: #ffcb6b; }
+      .code-method { color: #79b6f2; }
+      .code-variable { color: #9cdcfe; }
+      .code-string { color: #ce9178; }
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      .animate-fade-in { animation: fadeIn 0.2s ease-in-out; }
+      .line-path { stroke-dasharray: 1000; stroke-dashoffset: 1000; }
+      .line-path.draw { transition: stroke-dashoffset 2s ease-out; stroke-dashoffset: 0; }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-800">
+    <div id="root"></div>
+    <!-- Vite inyectará aquí el script compilado. La ruta ahora apunta a tu archivo fuente. -->
+    <script type="module" src="/src/index.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mediator Pattern Demo</title>
+  <style>
+    body {font-family: Arial, sans-serif; background:#f5f6fa; margin:0; padding:40px; color:#2f3640;}
+    .container {max-width:750px; margin:auto; background:white; padding:35px; border-radius:14px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);}
+    h1 {color:#0984e3; text-align:center;}
+    ul {line-height:1.8em;}
+    code {background:#ececec; padding:3px 6px; border-radius:4px;}
+    .footer {margin-top:20px; text-align:center; font-size:13px; color:#636e72;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🚀 Mediator Pattern Demo</h1>
+    <p>Este proyecto demuestra cómo el patrón <b>Mediator</b> coordina módulos sin acoplamiento directo.</p>
+
+    <h3>Rutas útiles</h3>
+    <ul>
+      <li><b>POST</b> <code>/orders</code> — Crear una orden enviando JSON.</li>
+      <li><b>GET</b> <code>/orders/log</code> — Ver el flujo de eventos (lo más importante).</li>
+      <li><b>GET</b> <code>/orders/inventory</code> — Ver el inventario actualizado.</li>
+    </ul>
+
+    <h3>Ejemplo de JSON</h3>
+    <code>{
+"orderId": "ORD-001",
+"items": [{ "sku": "AGUA_TRATADA", "qty": 5, "price": 8 }]
+}</code>
+
+    <div class="footer">Presentado por: <b>Alejandro Ovalle</b></div>
+  </div>
+</body>
+</html>

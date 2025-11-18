@@ -1,0 +1,6 @@
+{
+  "orderId": "ORD-001",
+  "items": [
+    { "sku": "AGUA_TRATADA", "qty": 5, "price": 8 }
+  ]
+}
